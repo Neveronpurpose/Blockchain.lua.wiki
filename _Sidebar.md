@@ -1,1 +1,0 @@
-[Dev Diary 1](https://github.com/Neveronpurpose?tab=repositories)
