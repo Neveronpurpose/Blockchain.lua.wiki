@@ -1,1 +1,1 @@
-[https://github.com/Neveronpurpose?tab=repositories](https://github.com/Neveronpurpose?tab=repositories)
+[Dev Diary 1](https://github.com/Neveronpurpose?tab=repositories)
